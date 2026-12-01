@@ -15,7 +15,7 @@ spec:
         app: seafile-redis
     spec:
       containers:
-      - image: redis:8.10.3
+      - image: redis:8.12.0
         name: seafile-redis
         imagePullPolicy: Always
         ports:
