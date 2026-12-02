@@ -14,7 +14,7 @@ spec:
         app: elanis-cdn
     spec:
       containers:
-      - image: ghcr.io/elanis/elanis-cdn:2026.11.01
+      - image: ghcr.io/elanis/elanis-cdn:2026.12.02
         name: elanis-cdn
         ports:
         - containerPort: 80
