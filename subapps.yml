@@ -8,6 +8,9 @@ spec:
   generators:
   - list:
       elements:
+      - name: 'anubis'
+        env: all
+        visibility: public
       - name: 'authentik'
         env: all
         visibility: public

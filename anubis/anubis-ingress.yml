@@ -1,0 +1,17 @@
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: anubis-ingressroute
+spec:
+  entryPoints:
+  - websecure
+  routes:
+  - match: Host(`anubis.dysnomia.studio`)
+    kind: Rule
+    services:
+    - name: anubis
+      port: 80
+    middlewares:
+      - name: security
+  tls:
+    secretName: anubis-tls-secret

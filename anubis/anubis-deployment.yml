@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: anubis
+spec:
+  replicas: 1
+  revisionHistoryLimit: 1
+  selector:
+    matchLabels:
+      app: anubis
+  template:
+    metadata:
+      labels:
+        app: anubis
+    spec:
+      containers:
+      - image: ghcr.io/techarohq/anubis:latest
+        name: anubis
+        ports:
+        - containerPort: 80
+        imagePullPolicy: Always
+        resources:
+          requests:
+            cpu: 5m
+            memory: 15Mi
+          limits:
+            cpu: 300m
+            memory: 500Mi
+        env:
+          - name: BIND
+            value: ":80"
+          - name: TARGET
+            value: " "
+          - name: REDIRECT_DOMAINS
+            value: "*.dysnomia.studio,dysnomia.studio"
+          - name: PUBLIC_URL
+            value: "https://anubis.dysnomia.studio"
+          - name: COOKIE_DOMAIN
+            value: "dysnomia.studio"
