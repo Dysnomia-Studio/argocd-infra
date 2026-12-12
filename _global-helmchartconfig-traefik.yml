@@ -45,6 +45,7 @@ spec:
 
     deployment:
       kind: DaemonSet
+      dnsPolicy: ClusterFirstWithHostNet
       initContainers:
         - name: copy-binary
           image: traefik:v3.7.4
