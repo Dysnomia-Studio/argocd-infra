@@ -14,7 +14,7 @@ spec:
         app: anubis
     spec:
       containers:
-      - image: ghcr.io/techarohq/anubis:latest
+      - image: ghcr.io/techarohq/anubis:v1.29.0
         name: anubis
         ports:
         - containerPort: 80
@@ -41,5 +41,3 @@ spec:
             value: "true"
           - name: OG_EXPIRY_TIME
             value: "1h"
-          - name: OG_CACHE_CONSIDER_HOST
-            value: "false"
