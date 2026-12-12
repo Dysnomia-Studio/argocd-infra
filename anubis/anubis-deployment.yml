@@ -37,3 +37,9 @@ spec:
             value: "https://anubis.dysnomia.studio"
           - name: COOKIE_DOMAIN
             value: "dysnomia.studio"
+          - name: OG_PASSTHROUGH
+            value: "true"
+          - name: OG_EXPIRY_TIME
+            value: "1h"
+          - name: OG_CACHE_CONSIDER_HOST
+            value: "false"
