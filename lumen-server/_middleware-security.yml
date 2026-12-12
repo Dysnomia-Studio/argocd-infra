@@ -7,9 +7,6 @@ spec:
     customFrameOptionsValue: sameorigin
     browserXssFilter: true
     contentTypeNosniff: true
-
-    #CSP
-    contentSecurityPolicy: "default-src 'self' data: 01.cdn.elanis.eu 'unsafe-inline'; frame-ancestors file: localhost"
     
     #HSTS Configuration
     stsIncludeSubdomains: true

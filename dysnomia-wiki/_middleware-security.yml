@@ -9,7 +9,7 @@ spec:
     contentTypeNosniff: true
 
     #CSP
-    contentSecurityPolicy: "default-src 'self' data: 01.cdn.elanis.eu anubis.dysnomia.studio 'unsafe-inline'; frame-ancestors file: localhost"
+    contentSecurityPolicy: "default-src 'self' data: anubis.dysnomia.studio 'unsafe-inline'"
     
     #HSTS Configuration
     stsIncludeSubdomains: true
