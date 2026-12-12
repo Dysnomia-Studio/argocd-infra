@@ -13,6 +13,7 @@ spec:
     - name: redmine-svc
       port: 80
     middlewares:
-      - name: security
+    - name: security
+    - name: anubis
   tls:
     secretName: redmine-tls-secret

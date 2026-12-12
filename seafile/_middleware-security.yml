@@ -10,7 +10,7 @@ spec:
     contentTypeNosniff: true
 
     #CSP
-    contentSecurityPolicy: "default-src 'self' data: 'unsafe-inline'"
+    contentSecurityPolicy: "default-src 'self' data: anubis.dysnomia.studio 'unsafe-inline'"
 
     #HSTS Configuration
     stsIncludeSubdomains: true

@@ -12,6 +12,7 @@ spec:
     - name: dysnomia-website
       port: 80
     middlewares:
-      - name: security
+    - name: security
+    - name: anubis
   tls:
     secretName: dysnomia-tls-secret

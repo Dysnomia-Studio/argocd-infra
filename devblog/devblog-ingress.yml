@@ -12,6 +12,7 @@ spec:
     - name: devblog
       port: 80
     middlewares:
-      - name: security
+    - name: security
+    - name: anubis
   tls:
     secretName: devblog-tls-secret
