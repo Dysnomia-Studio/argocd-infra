@@ -5,3 +5,6 @@ metadata:
 spec:
   forwardAuth:
     address: http://anubis.anubis.svc.cluster.local/.within.website/x/cmd/anubis/api/check
+    trustForwardHeader: true
+    maxBodySize: 10485760
+    maxResponseBodySize: 10485760
